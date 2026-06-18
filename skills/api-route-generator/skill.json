@@ -1,0 +1,10 @@
+{
+  "name": "api-route-generator",
+  "version": "1.1.0",
+  "description": "Generate typed REST / Next.js API routes with zod request validation and consistent error handling.",
+  "author": "skillforge",
+  "tags": ["api", "nextjs", "rest", "zod", "backend", "validation"],
+  "agents": ["claude-code", "cursor", "codex", "gemini", "aider"],
+  "files": [{ "source": "SKILL.md", "target": "api-route-generator/SKILL.md" }],
+  "category": "web-dev"
+}

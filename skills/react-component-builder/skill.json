@@ -1,0 +1,10 @@
+{
+  "name": "react-component-builder",
+  "version": "1.2.0",
+  "description": "Scaffold production-ready React components in TypeScript with co-located tests and stories.",
+  "author": "skillforge",
+  "tags": ["react", "typescript", "frontend", "components", "testing"],
+  "agents": ["claude-code", "cursor", "codex", "gemini", "aider"],
+  "files": [{ "source": "SKILL.md", "target": "react-component-builder/SKILL.md" }],
+  "category": "web-dev"
+}

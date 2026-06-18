@@ -1,0 +1,26 @@
+{
+  "skills": [
+    "react-component-builder",
+    "api-route-generator",
+    "pandas-eda",
+    "jupyter-notebook-cleaner",
+    "prd-writer"
+  ],
+  "bundles": [
+    {
+      "name": "web-dev",
+      "description": "Front-to-back web development: typed React components and validated API routes.",
+      "skills": ["react-component-builder", "api-route-generator"]
+    },
+    {
+      "name": "data-science",
+      "description": "Explore data and keep notebooks commit-clean.",
+      "skills": ["pandas-eda", "jupyter-notebook-cleaner"]
+    },
+    {
+      "name": "pm",
+      "description": "Product management essentials, starting with rigorous PRDs.",
+      "skills": ["prd-writer"]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "jupyter-notebook-cleaner",
+  "version": "1.0.1",
+  "description": "Clean Jupyter notebooks for commits: strip outputs, reset execution counts, remove dead cells, and format code.",
+  "author": "skillforge",
+  "tags": ["jupyter", "notebook", "python", "data-science", "cleanup", "git"],
+  "agents": ["claude-code", "cursor", "codex", "gemini", "aider"],
+  "files": [{ "source": "SKILL.md", "target": "jupyter-notebook-cleaner/SKILL.md" }],
+  "category": "data-science"
+}

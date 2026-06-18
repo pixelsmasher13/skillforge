@@ -1,0 +1,10 @@
+{
+  "name": "pandas-eda",
+  "version": "1.0.3",
+  "description": "Guide fast, rigorous exploratory data analysis of pandas DataFrames with sensible defaults and gotcha checks.",
+  "author": "skillforge",
+  "tags": ["python", "pandas", "data-science", "eda", "analysis"],
+  "agents": ["claude-code", "cursor", "codex", "gemini", "aider"],
+  "files": [{ "source": "SKILL.md", "target": "pandas-eda/SKILL.md" }],
+  "category": "data-science"
+}

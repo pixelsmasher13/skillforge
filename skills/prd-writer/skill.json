@@ -1,0 +1,10 @@
+{
+  "name": "prd-writer",
+  "version": "2.0.0",
+  "description": "Turn a rough feature brief into a crisp, reviewable Product Requirements Document.",
+  "author": "skillforge",
+  "tags": ["product", "pm", "prd", "requirements", "spec", "planning"],
+  "agents": ["claude-code", "cursor", "codex", "gemini", "aider"],
+  "files": [{ "source": "SKILL.md", "target": "prd-writer/SKILL.md" }],
+  "category": "PM"
+}
